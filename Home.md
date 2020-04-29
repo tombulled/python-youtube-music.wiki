@@ -2,6 +2,15 @@
 
 A Python client for the YouTube Music Web API
 
-## Quick Links:
-* Getting Started
-* Documentation
+### Quick Start
+* [Getting Started](#)
+
+### Reference:
+
+* [apis](#)
+* [constants](#)
+* [decorators](#)
+* [exceptions](#)
+* [parsers](#)
+* [types](#)
+* [utils](#)
